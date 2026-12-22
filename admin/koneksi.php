@@ -1,8 +1,9 @@
 <?php
-$host = "sql302.infinityfree.com";
-$user = "if0_43668569";
-$password = "BNQaJbHg7IRYij";
-$database = "if0_43668569_icabarokah";
+
+$host = "ISI_HOST_DATABASE";
+$user = "ISI_USERNAME_DATABASE";
+$pass = "ISI_PASSWORD_DATABASE";
+$db   = "ISI_NAMA_DATABASE";
 
 $conn = mysqli_connect($host, $user, $password, $database);
 
